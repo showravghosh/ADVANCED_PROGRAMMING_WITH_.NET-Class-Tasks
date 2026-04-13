@@ -1,0 +1,26 @@
+﻿@{
+    ViewBag.Title = "Login";
+}
+
+<h2>Login Page</h2>
+
+<form method="post">
+    <div>
+        <label>Username:</label>
+        <input type="text" name="username" value="@ViewBag.Username" />
+    </div> <br/>
+
+    <div>
+        <label>Password:</label>
+        <input type="password" name="password" value="@ViewBag.Password" />
+    </div>
+
+    <div>
+        <input type="checkbox" name="rememberMe" value="true"
+               @(ViewBag.Remember != null && ViewBag.Remember ? "checked" : "") />
+    </div>
+
+    <button type="submit">Login</button>
+
+    <p style="color:red">@ViewBag.Error</p>
+</form>
